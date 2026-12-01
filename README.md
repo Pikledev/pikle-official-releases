@@ -18,18 +18,24 @@ Visit https://pikledev.com for more info and additional little experiments and s
 
 A while back we ran a Make 100 Kickstarter campaign to find some beta testers, you can see the campaign at https://www.kickstarter.com/projects/pikle/pikle-programmable-games-console-for-mobile
 
-# Is Pikle free to use?
+# Try the Pikle Player demo
+
+We have a demo of the player running on the web site: https://pikledev.com/pages/demo.html
+
+You can try the samples and get a feel for how the player - though there's no substitute for playing the real thing on a real device.
+
+# Is Pikle free to download/use?
 
 Mostly yes, but we've got to make some money somewhere, so we've decided to charge for the deployment/debugging bit:
 
-- Pikle Tool (Windows and MacOS) is free to use and has an embedded Pikle Player so you don't even need the app (great if you just want to play around with learning Lua or coding some experiments/prototypes).
-- Pikle Player (iOS and Android) is free to try but the connection to Pikle Tool is behind an in-app purchase.
+- Pikle Tool (Windows and MacOS) is free to download and use and has an embedded Pikle Player so you don't even need the app (great if you just want to play around with learning Lua or coding some experiments/prototypes).
+- Pikle Player (iOS and Android) is free to download but the connection to Pikle Tool is behind an in-app purchase. You can play the built-in samples for free and you can even use the built-in code editor to write your own games - but Pikle Tool is a much friendlier experience!
 
 ## What can I do without paying?
 
 You can use Pikle Tool on desktop, make games just in Pikle Tool and use the source-level debugger (to step through and examine your code), follow the tutorials to learn Lua and Pikle, and use the quick templates in your own code.
 
-The purchase will unlock:
+The purchase (standard price is about £15 or $20) will unlock:
 
 - Deploy to, and play your games on, your mobile device
 - Debug your code as it plays on your device
